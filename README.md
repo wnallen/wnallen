@@ -1,21 +1,21 @@
 **Lawyer (not yours). New York City.**
 
-I run the global legal function at an enterprise software company: privacy, AI governance, M&A, commercial contracting, and third-party risk. I also write code.
+I run the global legal function at an enterprise software company: privacy, AI governance, M&A, commercial contracting, and third-party risk. I also dabble with code.
 
-Nothing here is legal advice. If you are taking legal advice from a GitHub profile, you need your own counsel more than most.
+Nothing here is legal advice. If you are taking legal advice from a GitHub profile, you really need your own counsel.
 
 ## Legal Hackers
 
-In April 2012 I co-organized a legal hackathon. It got out of hand and became [Legal Hackers](https://legalhackers.org), now 130+ chapters of lawyers, technologists, policymakers, designers, and academics who build things together instead of holding panels about building things.
+In April 2012 I co-organized a legal hackathon. It got out of hand and became [Legal Hackers](https://legalhackers.org), now 100+ chapters of lawyers, technologists, policymakers, designers, and academics who build things together instead of holding panels about building things.
 
 The premise hasn't changed: law should work better for the people making technology, and lawyers should use technology to work better for their clients.
 
 ## What I build
 
-Legal tooling with Claude and MCP. Agents take the repetitive analysis and run it against structured playbooks, so the hours go to the judgment calls. Most of it is private.
+Legal tooling with Claude and MCP. Agents take repetitive analysis and run it against structured playbooks, so hours go to judgment calls. Most of it is private.
 
-- Redliners: buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
-- Amendment monitor: watches vendor terms incorporated by reference and flags when they change
+- Redliners: data tools around market practice in contract negotiation; buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
+- Amendment monitor: agentic tool watching vendor documents incorporated by reference and flags when they change
 - Privacy: DPIA generation and Article 30 records
 - Eval harness: regression tests that check the skills still enforce the playbook
 
@@ -27,6 +27,6 @@ AI governance and privacy, collective enforcement and complex litigation in the 
 
 ## Otherwise
 
-Jazz, avant-garde, and world music. Taiwanese and Japanese food. Whisky. Sports analytics and fantasy strategy, pursued with more rigor than the stakes justify.
+Jazz, avant-garde, and world music. Taiwanese and Japanese food. Whisky. Sports analytics and fantasy strategy.
 
-If you work on law, emerging technology, or how institutions decide things under uncertainty, get in touch on [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE).
+If you work on law, emerging technology, or how institutions decide things under uncertainty, get in touch on [LinkedIn](https://www.linkedin.com/in/warrenallen1?utm_source=share_via&utm_content=profile&utm_medium=member_ios).
