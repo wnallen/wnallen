@@ -12,11 +12,12 @@ The premise hasn't changed: law should work better for the people making technol
 
 ## What I build
 
-Legal tooling with Claude and MCP. Agents take repetitive analysis and run it against structured playbooks, so hours go to judgment calls. Most of it is private.
+Legal tooling with Claude and MCP. Agents take repetitive analysis and run it against structured playbooks, so hours go to judgment calls. Most of it is private; the public pieces are linked.
 
-- Redlining: data tools around market practice in contract negotiation; buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
-- Amendment monitor: agentic tool watching vendor documents incorporated by reference and flags when they change
-- Privacy: DPIA generation and Article 30 records
+- Market data: [market-position-lookup](https://github.com/wnallen/market-position-lookup), an index of what is actually market for contract provisions
+- Redlining: buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
+- Amendment monitor: an agent that watches vendor documents incorporated by reference and flags when they change
+- Privacy: [DPIA generation](https://github.com/wnallen/dpia-generator) and Article 30 records
 - Eval harness: regression tests that check the skills still enforce the playbook
 
 Most of the engineering is translating "it depends" into something a tool call can act on.
@@ -29,4 +30,4 @@ AI governance and privacy, collective enforcement and complex litigation in the 
 
 Jazz, avant-garde, and world music. Taiwanese and Japanese food. Whisky. Sports analytics and fantasy strategy.
 
-If you work on law, emerging technology, or how institutions decide things under uncertainty, get in touch on [LinkedIn](https://www.linkedin.com/in/warrenallen1?utm_source=share_via&utm_content=profile&utm_medium=member_ios).
+If you work on law, emerging technology, or how institutions decide things under uncertainty, get in touch on [LinkedIn](https://www.linkedin.com/in/warrenallen1).
