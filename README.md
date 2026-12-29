@@ -1,44 +1,33 @@
-## Hi there 👋
+**Lawyer (not yours). New York City.**
 
-**Lawyer (but not yours) • New York City**
+I run the global legal function at an enterprise software company: privacy, AI governance, M&A, commercial contracting, and third-party risk. I also dabble with code.
 
-I’m an in-house counsel and legal technologist working at the intersection of law, technology, and organizational risk. I lead the global legal function for an enterprise software company, overseeing privacy, AI governance, M&A, and third-party risk management.
+Nothing here is legal advice. If you are taking legal advice from a GitHub profile, you really need your own counsel.
 
-Important to call out that nothing here is legal advice, and you always need to validate with your own counsel.
+## Legal Hackers
 
----
+In April 2012 I co-organized a legal hackathon. It got out of hand and became [Legal Hackers](https://legalhackers.org), now 100+ chapters of lawyers, technologists, policymakers, designers, and academics who build things together instead of holding panels about building things.
 
-### 🌐 The Legal Hackers Movement
+The premise hasn't changed: law should work better for the people making technology, and lawyers should use technology to work better for their clients.
 
-In April 2012, I co-organized a first-of-its kind **Legal Hackathon**—an event that seeded what became **Legal Hackers**, a global movement that has grown to over 130 chapters worldwide. We bring together lawyers, policymakers, designers, technologists, and academics to explore and build creative solutions at the intersection of law and technology.
+## What I build
 
-The founding mission still guides my work:
+Legal tooling with Claude and MCP. Agents take repetitive analysis and run it against structured playbooks, so hours go to judgment calls. Most of it is private; the public pieces are linked.
 
-> *"The goal is to morph and evolve the law on one hand to better serve technologists, enterprises and society, but also harness technology so that lawyers can better service their clients."*
+- Market data: [market-position-lookup](https://github.com/wnallen/market-position-lookup), an index of what is actually market for contract provisions
+- Redlining: buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
+- Amendment monitor: an agent that watches vendor documents incorporated by reference and flags when they change
+- Privacy: [DPIA generation](https://github.com/wnallen/dpia-generator) and Article 30 records
+- Eval harness: regression tests that check the skills still enforce the playbook
 
----
+Most of the engineering is translating "it depends" into something a tool call can act on.
 
-### 🛠️ What I'm Building & Researching
+## Writing and speaking
 
-* **Agentic Legal Workflows:** Building automated legal tooling using Claude and Model Context Protocol (MCP) architectures to streamline repetitive analysis.
-* **Legal AI Architecture:** Exploring RAG+, agentic orchestration, structured playbook schemas, and translating complex legal logic into reliable tool-use patterns.
+AI governance and privacy, collective enforcement and complex litigation in the US, and the General Counsel's role in cross-border transactions. Some of it, admittedly, on panels.
 
----
+## Otherwise
 
-### 📚 Background & Interests
+Jazz, avant-garde, and world music. Taiwanese and Japanese food. Whisky. Sports analytics and fantasy strategy.
 
-* ⚖️ **Core Practice:** Privacy law • AI governance • Complex commercial contracting • M&A • Third-party risk
-* 🎷 **Culture:** Jazz, avant-garde, and world music • Taiwanese and Japanese food and whisky appreciation
-* 📊 **Sports Analytics:** Advanced quantitative metrics, fantasy sports strategy, and AI-based pattern recognition
-
----
-
-### 🎤 Writing & Speaking
-
-* Author on collective enforcement actions and complex litigation structures in the US.
-* Moderator and panelist on the evolving role of General Counsel in complex cross-border transactions.
-* Speaker and writer on the intersections of business, music, and technology.
-
----
-
-*Always open to connecting with folks working where law, emerging technology, and institutional decision-making under uncertainty collide.*
+If you work on law, emerging technology, or how institutions decide things under uncertainty, get in touch on [LinkedIn](https://www.linkedin.com/in/warrenallen1).
