@@ -2,7 +2,7 @@
 
 I run the global legal function at an enterprise software company: privacy, AI governance, M&A, commercial contracting, and third-party risk. I also dabble with code.
 
-Nothing here is legal advice. If you are taking legal advice from a GitHub profile, you really need your own counsel.
+The views here are my own and do not reflect those of my employer. Nothing here is legal advice. If you are taking legal advice from a GitHub profile, you really need your own counsel.
 
 ## Legal Hackers
 
