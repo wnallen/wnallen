@@ -12,15 +12,14 @@ The premise hasn't changed: law should work better for the people making technol
 
 ## What I build
 
-Legal tooling with Claude and MCP. Agents take the repetitive analysis and run it against structured playbooks, so the hours go to the judgment calls.
+Legal tooling with Claude and MCP. Agents take the repetitive analysis and run it against structured playbooks, so the hours go to the judgment calls. Most of it is private.
 
-- **Redliners:** buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
-- **NDA email agent:** marked-up NDA in, playbook check, redline and signature copy out
-- **Amendment monitor:** watches vendor terms incorporated by reference and flags when they change
-- **Privacy:** DPIA generation and Article 30 records
-- **Eval harness:** regression tests that check the skills still enforce the playbook
+- Redliners: buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
+- Amendment monitor: watches vendor terms incorporated by reference and flags when they change
+- Privacy: DPIA generation and Article 30 records
+- Eval harness: regression tests that check the skills still enforce the playbook
 
-Most of this is private. Most of the engineering is translating "it depends" into something a tool call can act on.
+Most of the engineering is translating "it depends" into something a tool call can act on.
 
 ## Writing and speaking
 
