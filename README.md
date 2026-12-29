@@ -14,7 +14,7 @@ The premise hasn't changed: law should work better for the people making technol
 
 Legal tooling with Claude and MCP. Agents take repetitive analysis and run it against structured playbooks, so hours go to judgment calls. Most of it is private.
 
-- Redliners: data tools around market practice in contract negotiation; buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
+- Redlining: data tools around market practice in contract negotiation; buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
 - Amendment monitor: agentic tool watching vendor documents incorporated by reference and flags when they change
 - Privacy: DPIA generation and Article 30 records
 - Eval harness: regression tests that check the skills still enforce the playbook
