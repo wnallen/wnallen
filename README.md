@@ -14,10 +14,10 @@ The premise hasn't changed: law should work better for the people making technol
 
 Legal tooling with Claude and MCP. Agents take repetitive analysis and run it against structured playbooks, so hours go to judgment calls. Most of it is private; the public pieces are linked.
 
-- Market data: [market-position-lookup](https://github.com/wnallen/market-position-lookup), an index of what is actually market for contract provisions
+- Market data: [market-position-lookup](https://github.com/wnallen/market-position-lookup), an empirical index of what is actually market for contract provisions, with confidence intervals and verbatim exemplars
 - Redlining: buyer-side supplier contracts, mutual NDAs, and M&A purchase agreements, returned as tracked-changes Word files
-- Amendment monitor: an agent that watches vendor documents incorporated by reference and flags when they change
-- Privacy: [DPIA generation](https://github.com/wnallen/dpia-generator) and Article 30 records
+- Terms monitoring: [terms-drift-monitor](https://github.com/wnallen/terms-drift-monitor), an agent that watches the online terms your contracts incorporate by reference and flags unilateral changes before the notice or objection window closes
+- Privacy: [dpia-generator](https://github.com/wnallen/dpia-generator) for GDPR Article 35 assessments and [ropa-builder](https://github.com/wnallen/ropa-builder) for Article 30 records
 - Eval harness: regression tests that check the skills still enforce the playbook
 
 Most of the engineering is translating "it depends" into something a tool call can act on.
